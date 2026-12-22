@@ -1,4 +1,4 @@
-FROM coturn/coturn:4.19.1-alpine
+FROM coturn/coturn:4.19.2-alpine
 
 USER root:root
 
