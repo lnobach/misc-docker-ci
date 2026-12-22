@@ -4,9 +4,9 @@ RUN apk add --no-cache sudo curl autoconf automake libtool pkgconf build-base \
   glib-dev libconfig-dev libnice-dev jansson-dev openssl-dev zlib \
   gengetopt libwebsockets-dev libogg-dev libsrtp-dev curl-dev git
 
-ARG USRSCTP_VERSION=c625e21950600460cb5c6075616eb1622df2b06a
-ARG LIBSRTP_VERSION=v2.8.2
-ARG JANUS_VERSION=v1.4.3
+ARG USRSCTP_VERSION=c8aebc95f877c7d506942d84b40e3ae6e5cfc9c7
+ARG LIBSRTP_VERSION=v2.8.3
+ARG JANUS_VERSION=v1.4.7
 
 RUN cd /tmp && \
     git clone https://github.com/sctplab/usrsctp && \
